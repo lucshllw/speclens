@@ -1,0 +1,79 @@
+[
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "home": {
+      "overflow": 0,
+      "font": "\"Inter Variable\", system-ui, sans-serif",
+      "hero": {
+        "x": 20,
+        "y": 91,
+        "width": 350,
+        "height": 83.28125
+      },
+      "form": {
+        "x": 20,
+        "y": 293.28125,
+        "width": 350,
+        "height": 154
+      },
+      "cli": {
+        "x": 20,
+        "y": 724.28125,
+        "width": 350,
+        "height": 46
+      }
+    },
+    "report": {
+      "overflow": 0,
+      "desk": {
+        "x": 16,
+        "y": 248.9375,
+        "width": 358,
+        "height": 565
+      },
+      "canvas": {
+        "x": 16,
+        "y": 248.9375,
+        "width": 358,
+        "height": 565
+      },
+      "screenshot": {
+        "x": 102.08499908447266,
+        "y": 350.9375,
+        "width": 214.83001708984375,
+        "height": 660.0785522460938
+      },
+      "inspector": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "bodyOverflow": "visible"
+    },
+    "consoleErrors": [],
+    "buttonBox": {
+      "x": 167.59375,
+      "y": 767.9375,
+      "width": 206.40625,
+      "height": 46
+    },
+    "drawer": {
+      "x": 5,
+      "y": 149,
+      "width": 380,
+      "height": 695,
+      "focused": "Fechar inspector",
+      "bodyOverflow": "visible"
+    },
+    "focusReturned": true
+  },
+  {
+    "motion": "normal",
+    "dialogVisible": true,
+    "limits": "Frames at interaction and after 220 ms; no FPS assertion."
+  }
+]

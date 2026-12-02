@@ -1,0 +1,194 @@
+[
+  {
+    "viewport": {
+      "width": 1366,
+      "height": 650
+    },
+    "home": {
+      "overflow": 0,
+      "font": "\"Inter Variable\", system-ui, sans-serif",
+      "hero": {
+        "x": 108,
+        "y": 95.078125,
+        "width": 655,
+        "height": 135.84375
+      },
+      "form": {
+        "x": 108,
+        "y": 346,
+        "width": 1150,
+        "height": 104
+      },
+      "cli": {
+        "x": 250.453125,
+        "y": 602,
+        "width": 296.609375,
+        "height": 46
+      }
+    },
+    "report": {
+      "overflow": 0,
+      "desk": {
+        "x": 26,
+        "y": 247.59375,
+        "width": 1314,
+        "height": 380
+      },
+      "canvas": {
+        "x": 282,
+        "y": 247.59375,
+        "width": 718,
+        "height": 568.1875
+      },
+      "screenshot": {
+        "x": 412.4800109863281,
+        "y": 350.59375,
+        "width": 491.0399475097656,
+        "height": 399.99298095703125
+      },
+      "inspector": {
+        "x": 1014,
+        "y": 247.59375,
+        "width": 326,
+        "height": 568.1875
+      },
+      "bodyOverflow": "visible"
+    },
+    "consoleErrors": []
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "home": {
+      "overflow": 0,
+      "font": "\"Inter Variable\", system-ui, sans-serif",
+      "hero": {
+        "x": 145,
+        "y": 94,
+        "width": 655,
+        "height": 140.375
+      },
+      "form": {
+        "x": 145,
+        "y": 348.375,
+        "width": 1150,
+        "height": 104
+      },
+      "cli": {
+        "x": 287.453125,
+        "y": 604.375,
+        "width": 296.609375,
+        "height": 46
+      }
+    },
+    "report": {
+      "overflow": 0,
+      "desk": {
+        "x": 26,
+        "y": 247.59375,
+        "width": 1388,
+        "height": 628
+      },
+      "canvas": {
+        "x": 282,
+        "y": 247.59375,
+        "width": 792,
+        "height": 628
+      },
+      "screenshot": {
+        "x": 422.8399963378906,
+        "y": 350.59375,
+        "width": 544.320068359375,
+        "height": 443.39398193359375
+      },
+      "inspector": {
+        "x": 1088,
+        "y": 247.59375,
+        "width": 326,
+        "height": 628
+      },
+      "bodyOverflow": "visible"
+    },
+    "consoleErrors": [],
+    "splitCaptures": 2
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "home": {
+      "overflow": 0,
+      "font": "\"Inter Variable\", system-ui, sans-serif",
+      "hero": {
+        "x": 20,
+        "y": 91,
+        "width": 350,
+        "height": 83.28125
+      },
+      "form": {
+        "x": 20,
+        "y": 293.28125,
+        "width": 350,
+        "height": 154
+      },
+      "cli": {
+        "x": 20,
+        "y": 724.28125,
+        "width": 350,
+        "height": 46
+      }
+    },
+    "report": {
+      "overflow": 0,
+      "desk": {
+        "x": 16,
+        "y": 248.9375,
+        "width": 358,
+        "height": 565
+      },
+      "canvas": {
+        "x": 16,
+        "y": 248.9375,
+        "width": 358,
+        "height": 565
+      },
+      "screenshot": {
+        "x": 102.08499908447266,
+        "y": 350.9375,
+        "width": 214.83001708984375,
+        "height": 660.0785522460938
+      },
+      "inspector": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "bodyOverflow": "visible"
+    },
+    "consoleErrors": [],
+    "buttonBox": {
+      "x": 167.59375,
+      "y": 767.9375,
+      "width": 206.40625,
+      "height": 46
+    },
+    "drawer": {
+      "x": 5,
+      "y": 149,
+      "width": 380,
+      "height": 695,
+      "focused": "Fechar inspector",
+      "bodyOverflow": "visible"
+    },
+    "focusReturned": true
+  },
+  {
+    "motion": "normal",
+    "dialogVisible": true,
+    "limits": "Frames at interaction and after 220 ms; no FPS assertion."
+  }
+]

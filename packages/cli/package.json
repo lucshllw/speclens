@@ -1,0 +1,29 @@
+{
+  "name": "@speclens/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "CLI local de auditoria visual, acessibilidade e regressão responsiva do SpecLens",
+  "bin": {
+    "speclens": "./dist/speclens.js"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "files": [
+    "dist/speclens.js"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.64.1",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@speclens/api": "workspace:*",
+    "@speclens/core": "workspace:*",
+    "esbuild": "0.25.12"
+  }
+}

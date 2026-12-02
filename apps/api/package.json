@@ -1,0 +1,39 @@
+{
+  "name": "@speclens/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "start": "node dist/main.js",
+    "dev": "tsx src/main.ts",
+    "seed": "node dist/seed.js"
+  },
+  "dependencies": {
+    "@speclens/core": "workspace:*",
+    "drizzle-orm": "0.45.4",
+    "pg": "8.23.1",
+    "@electric-sql/pglite": "0.6.1",
+    "fastify": "5.12.8",
+    "playwright": "1.64.1",
+    "axe-core": "4.14.1",
+    "sharp": "0.35.6",
+    "@aws-sdk/client-s3": "3.1130.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "drizzle-kit": "0.31.11"
+  },
+  "exports": {
+    "./audit": {
+      "import": "./dist/audit/index.js",
+      "types": "./dist/audit/index.d.ts"
+    },
+    "./egress": {
+      "import": "./dist/egress.js",
+      "types": "./dist/egress.d.ts"
+    }
+  }
+}

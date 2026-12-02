@@ -1,0 +1,22 @@
+{
+  "reference": "C:\\Users\\lucas\\Downloads\\PROJECT\\design\\lock-01\\workbench-1440.png",
+  "candidate": "C:\\Users\\lucas\\Downloads\\PROJECT\\qa\\evidencias-visuais\\workbench-1440-actual.png",
+  "original_dimensions": [
+    2880,
+    1800
+  ],
+  "compared_dimensions": [
+    2880,
+    1800
+  ],
+  "crop": null,
+  "mask": null,
+  "mask_threshold": null,
+  "tolerance_per_rgb_channel": 16,
+  "included_pixels": 5184000,
+  "pixels_above_tolerance": 813903,
+  "fraction_pixels_above_tolerance": 0.1570028935185185,
+  "mean_absolute_rgb_error_0_to_255": 15.537543724279836,
+  "interpretation": "Pixel difference metrics only. Not a percentage of fidelity or UX equivalence. Running motion, antialiasing and font rendering can produce differences.",
+  "overlay_note": "50/50 RGB blend; mask affects metrics and diff, not overlay."
+}

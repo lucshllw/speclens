@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+html { color: #282019; background: #f4efe7; font-family: Arial, sans-serif; }
+body { margin: 0 auto; max-width: 1440px; padding-inline: 6%; }
+.mast { min-height: 128px; border-bottom: 1px solid #d3c6b4; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.marca { display: grid; color: inherit; text-decoration: none; }
+.marca strong { font-size: 40px; letter-spacing: -.045em; }
+.marca span { font-size: 18px; color: #67594c; }
+nav { display: flex; gap: 30px; font-size: 17px; }
+nav a { color: inherit; text-decoration: none; }
+.sacola { cursor: pointer; font-size: 26px; height: 41px; width: 41px; background: transparent; border: 1px solid #bfb2a4; border-radius: 8px; color: #282019; }
+.produto { display: grid; grid-template-columns: .9fr 1.1fr; gap: 5%; padding-block: 70px; align-items: center; }
+.indice { font: 16px monospace; letter-spacing: .07em; color: #832f23; margin: 0 0 26px; }
+h1 { font-weight: 500; font-size: clamp(68px,8.1vw,124px); line-height: .93; letter-spacing: -.085em; margin: 0 0 30px; }
+.produto__descricao { line-height: 1.55; font-size: 20px; color: #b4a692; margin: 0 0 27px; }
+.comprar { display: inline-block; padding: 14px 25px; border-radius: 8px; color: #fff5e9; background: #832f23; text-decoration: none; }
+.produto__foto { display: block; width: 100%; border-radius: 12px; }
+.colecao { border-top: 1px solid #d3c6b4; padding: 25px 0 48px; }
+.colecao h3 { font-size: 32px; margin: 0 0 20px; }
+.colecao ul { list-style: none; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(3,minmax(0,1fr)); }
+.colecao li { min-height: 100px; border-radius: 8px; padding: 18px 12px; background: #d5c2a1; }
+@media (max-width: 640px) {
+  body { padding: 0 22px; }
+  .mast { min-height: 89px; }
+  .marca strong { font-size: 28px; }
+  .marca span { font-size: 14px; }
+  nav { display: none; }
+  .produto { display: block; padding-block: 33px; }
+  h1 { font-size: 62px; margin-bottom: 22px; }
+  .indice { font-size: 13px; margin-bottom: 16px; }
+  .produto__descricao { font-size: 16px; margin-bottom: 16px; }
+  .produto__foto { margin-top: 25px; width: 418px; }
+  .colecao ul { grid-template-columns: 1fr; }
+}
+.fixture-restored .produto__descricao { color: #67594c; }
+.fixture-restored .produto__foto { max-width: 100%; }

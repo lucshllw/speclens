@@ -1,0 +1,22 @@
+{
+  "reference": "C:\\Users\\lucas\\Downloads\\PROJECT\\design\\lock-01\\scanner-1366.png",
+  "candidate": "C:\\Users\\lucas\\Downloads\\PROJECT\\qa\\evidencias-visuais\\scanner-1366-actual.png",
+  "original_dimensions": [
+    2732,
+    1300
+  ],
+  "compared_dimensions": [
+    2732,
+    1300
+  ],
+  "crop": null,
+  "mask": null,
+  "mask_threshold": null,
+  "tolerance_per_rgb_channel": 16,
+  "included_pixels": 3551600,
+  "pixels_above_tolerance": 388427,
+  "fraction_pixels_above_tolerance": 0.10936676427525623,
+  "mean_absolute_rgb_error_0_to_255": 12.840704752787476,
+  "interpretation": "Pixel difference metrics only. Not a percentage of fidelity or UX equivalence. Running motion, antialiasing and font rendering can produce differences.",
+  "overlay_note": "50/50 RGB blend; mask affects metrics and diff, not overlay."
+}

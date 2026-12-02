@@ -1,0 +1,30 @@
+{
+  "name": "speclens-workspace",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.14.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "lint": "eslint . --max-warnings=0",
+    "test:unit": "vitest run unit.test.ts",
+    "test:integration": "vitest run integration.test.ts",
+    "test:e2e": "pnpm build && playwright test",
+    "speclens": "node packages/cli/dist/speclens.js",
+    "check:secrets": "node scripts/check-secrets.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "@types/node": "^22.19.0",
+    "eslint": "9.39.4",
+    "typescript-eslint": "8.74.0",
+    "tsx": "^4.21.0",
+    "typescript": "5.9.3",
+    "vitest": "^4.0.18",
+    "@playwright/test": "1.64.1",
+    "@axe-core/playwright": "4.14.1"
+  }
+}

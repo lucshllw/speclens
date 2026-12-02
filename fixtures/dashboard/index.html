@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Vetor — Painel de operações</title><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Painel fictício para demonstração do SpecLens.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d171c;color:#eff8f8;font:16px Arial,sans-serif}
+header{border-bottom:1px solid #284249;padding:21px 5%;font-weight:700;letter-spacing:.13em;color:#8de3d8}
+main{display:grid;grid-template-columns:240px 1fr;min-height:84vh}
+aside{padding:34px 26px;background:#122228;color:#aec6c8}aside a{display:block;color:inherit;margin-bottom:24px}
+section{padding:44px 5%;min-width:0}h1{font-size:clamp(39px,6vw,80px);margin:0 0 18px;letter-spacing:-.05em}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-block:34px}
+article{background:#192d34;border:1px solid #345159;border-radius:13px;padding:20px}.metric{font-size:36px}
+.table{width:100%;border-collapse:collapse;background:#192d34}th,td{text-align:left;padding:16px 12px;border-bottom:1px solid #345159}th{font-size:11px;color:#adc4c6}
+button{border:1px solid #adc4c6;background:transparent;color:#eff8f8;border-radius:1px;width:18px;height:18px;padding:0;vertical-align:middle}button+button{margin-left:2px}
+@media(max-width:720px){main{display:block}aside{display:none}section{padding:33px 20px}.metrics{grid-template-columns:1fr}.table{min-width:465px}}
+</style></head>
+<body>
+<header>VETOR / OPERAÇÕES</header>
+<main><aside><nav aria-label="Módulos"><a href="#painel">Visão geral</a><a href="#rotas">Rotas</a></nav></aside>
+<section id="painel"><h1>Visão geral</h1><p>Acompanhe entregas e incidentes da operação.</p>
+<div class="metrics"><article><p>Em trânsito</p><p class="metric">24</p></article><article><p>Concluídas</p><p class="metric">106</p></article><article><p>Em revisão</p><p class="metric">3</p></article></div>
+<h2 id="rotas">Rotas recentes</h2>
+<table class="table"><thead><tr><th>Rota</th><th>Status</th><th>Ações</th></tr></thead><tbody><tr><td>Rota Norte</td><td>Em trânsito</td><td><button type="button"><span aria-hidden="true">+</span></button><button type="button" title="Exportar">↓</button></td></tr><tr><td>Rota Sul</td><td>Concluída</td><td><button type="button"><span aria-hidden="true">+</span></button><button type="button" title="Exportar">↓</button></td></tr></tbody></table>
+</section></main>
+</body></html>

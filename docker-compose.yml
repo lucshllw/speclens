@@ -1,0 +1,52 @@
+services:
+  postgres:
+    image: postgres:17-bookworm
+    environment:
+      POSTGRES_USER: speclens
+      POSTGRES_PASSWORD: speclens_dev
+      POSTGRES_DB: speclens
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U speclens -d speclens"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    init: true
+    shm_size: 1gb
+    security_opt:
+      - seccomp=./infra/playwright-seccomp.json
+    environment:
+      DATABASE_URL: postgresql://speclens:speclens_dev@postgres:5432/speclens
+      SCREENSHOT_DIR: /data/screenshots
+    volumes:
+      - screenshots:/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: ["sh", "-c", "node dist/seed.js && exec node dist/main.js"]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4310/api/health').then(r => { if (!r.ok) process.exit(1) }).catch(() => process.exit(1))"]
+      start_period: 45s
+      interval: 10s
+      timeout: 8s
+      retries: 8
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    environment:
+      SPECLENS_API_URL: http://api:4310
+      NEXT_PUBLIC_SITE_URL: http://localhost:3000
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  postgres-data:
+  screenshots:
